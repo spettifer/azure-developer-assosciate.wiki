@@ -38,4 +38,4 @@
 # Blob Trigger
 * Executes when a file is uploaded or updated in blob storage, location of which you specify
 * Path is both the location (blob container) being monitored and a filter for blobs, e.g. `container-name/{name}` identifies all blobs in the container, whereas `container-name/{name}.png` would be all png files in the container
-Name is passed to your function when the trigger is activated
+ *Name is passed to your function when the trigger is activated
