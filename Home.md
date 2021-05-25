@@ -1,2 +1,2 @@
-Welcome to the my revision notes for the Axure Associate Developer course
+Welcome to the my revision notes for the Azure Associate Developer course
 
