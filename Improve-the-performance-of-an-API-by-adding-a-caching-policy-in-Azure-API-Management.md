@@ -1,6 +1,6 @@
 [Self-guided course](https://docs.microsoft.com/en-us/learn/modules/improve-api-performance-with-apim-caching-policy/?ns-enrollment-type=LearningPath&ns-enrollment-id=learn.architect-api-integration)
 
-* Apim policies allow API behaviour changes through configuration, e.g. Set limits, convert response formats, enforce security requirements, set up and control a cache
+* APIM policies allow API behaviour changes through configuration, e.g. Set limits, convert response formats, enforce security requirements, set up and control a cache
 * Polices are executed in order
 * Policy documents are XML structures that control API behaviour
 * Are executed at four distinct lifecycle stages of a request:
