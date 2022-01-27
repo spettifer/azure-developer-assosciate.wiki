@@ -1,1 +1,1 @@
-*##Publish and manage your APIs with Azure API Management
+* ##Publish and manage your APIs with Azure API Management
