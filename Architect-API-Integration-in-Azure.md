@@ -1,1 +1,5 @@
-* ## Publish and manage your APIs with Azure API Management
+* ### [Publish and manage your APIs with Azure API Management](https://github.com/spettifer/azure-developer-assosciate/wiki/Publish-and-manage-your-APIs-with-Azure-API-Management)
+* ### [Improve the performance of an API by adding a caching policy in Azure API Management](https://github.com/spettifer/azure-developer-assosciate/wiki/Improve-the-performance-of-an-API-by-adding-a-caching-policy-in-Azure-API-Management)
+* ### [Protect your APIs on Azure API Management](https://github.com/spettifer/azure-developer-assosciate/wiki/Protect-your-APIs-on-Azure-API-Management)
+* ### [Control authentication for your APIs with Azure API Management](https://github.com/spettifer/azure-developer-assosciate/wiki/Control-authentication-for-your-APIs-with-Azure-API-Management)
+* ### [Expose multiple Azure Function apps as a consistent API by using Azure API Management](https://github.com/spettifer/azure-developer-assosciate/wiki/Expose-multiple-Azure-Function-apps-as-a-consistent-API-by-using-Azure-API-Management)
