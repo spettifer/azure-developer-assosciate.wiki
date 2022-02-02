@@ -1,4 +1,4 @@
-* ## [Components of API Management](https://github.com/spettifer/azure-developer-assosciate/wiki/Components-of-API-Management)
+* ### [Components of API Management](https://github.com/spettifer/azure-developer-assosciate/wiki/Components-of-API-Management)
 * ### [Publish and manage your APIs with Azure API Management](https://github.com/spettifer/azure-developer-assosciate/wiki/Publish-and-manage-your-APIs-with-Azure-API-Management)
 * ### [Improve the performance of an API by adding a caching policy in Azure API Management](https://github.com/spettifer/azure-developer-assosciate/wiki/Improve-the-performance-of-an-API-by-adding-a-caching-policy-in-Azure-API-Management)
 * ### [Protect your APIs on Azure API Management](https://github.com/spettifer/azure-developer-assosciate/wiki/Protect-your-APIs-on-Azure-API-Management)
