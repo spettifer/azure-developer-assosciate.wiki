@@ -1,7 +1,7 @@
 [Self-guided course](https://docs.microsoft.com/en-us/learn/modules/publish-manage-apis-with-azure-api-management/?ns-enrollment-type=LearningPath&ns-enrollment-id=learn.architect-api-integration)
 
 * Purpose of Azure API  Management is to essentially outsource time-consuming boilerplate such as authorisation, rate limiting, caching, etc. Allows you to focus on business logic, not re-inventing the wheel
-* OpenAPI Swagger docs are likely to be a good idea (although not yet confirmed as a necessity for API Management) - Swashbuckle or similar to generate
+* OpenAPI Swagger docs are likely to be a good idea (although not strictly a necessity for API Management) - Swashbuckle or similar to generate
 * Pricing wise, consumption may well be the way to go - basic tier is ~£100/month, developer £35. Consumption includes 1 million calls/month, but has limitations like no built in caching so you need to provide something (like Azure Redis so that incurs extra cost. Basic tier caching isn't amazing at 50MB per scale out unit, but then it depends what you need to cache.
     * Other than above limits and lack of 'developer portal', consumption is much like basic and standard in terms of feature sets - although standard does feature AAD integration in dev portal, but that may or may not be important
         * Developer portal is the feature which allows external users to test and explore APIs exposed by AAPIM when creating their integrations
