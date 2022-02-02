@@ -14,7 +14,7 @@ Imagine an API that provides census data. There's a lot of sensitive data in a c
 * Transformation policies modify the content of an API call and can apply to headers or content
 * Types of transformation policy supported by APIM:
 | Transform | Description |
-------------------------
+| --------- | ----------- |
 | Convert JSON to XML | Converts a request or response body from JSON to XML. |
 | Convert XML to JSON | Converts a request or response body from XML to JSON. |
 | Find and replace string in body | Finds a request or response substring and replaces it with a different substring. |
