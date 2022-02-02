@@ -25,7 +25,7 @@
     * Call rate limiting to restrict inbound calls
     * Setting inbound and outbound headers
 * Policies can be applied and viewed in portal in the Design tab (or through Azure Powershell)
-* Products: A Product is a collection of APIs
+* <a name="productDefn"></a>Products: A Product is a collection of APIs
     * APIs can be assigned to more than one product
     * Can be used to assign APIs to de-facto roles (such as Partners and Suppliers for example - they may share one or more APIs but one may have APIs the other does not and vice versa)
     * Polices can be applied to Products so each Product can have it's own access rules, quotas, terms of use etc independent of other products
