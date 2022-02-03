@@ -67,3 +67,4 @@
     </when>
 </choose>
 ```
+* Note that you can combine certs with subscription keys and indeed should do as sub keys are for authorisation if you use certs for authentication
