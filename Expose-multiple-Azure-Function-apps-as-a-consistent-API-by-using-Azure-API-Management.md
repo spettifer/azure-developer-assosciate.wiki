@@ -1,0 +1,4 @@
+[Self-guided course](https://docs.microsoft.com/en-us/learn/modules/build-serverless-api-with-functions-api-management/)
+
+* APIM is a great way to present microservices as a unified API, and works especially well with serverless products. Microservices are developed and scaled independently so instead of a giant monolith API which might require a lot of effort and cost to scale just so one part can work adequately, those parts which need more resource can be scaled either manually or elastically without impacting the cost or availability of other micro services, and yet to an external consumer APIM makes it look like a single, coherent API
+* The obvious example here is Azure Functions with an HTTP Trigger
