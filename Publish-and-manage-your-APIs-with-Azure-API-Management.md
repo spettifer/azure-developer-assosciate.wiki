@@ -13,7 +13,7 @@
     * WADL
     * WSDL
     * Logic App (Expose logic apps as API endpoints)
-    * PI App (API hosted within API service in Azure)
+    * API App (API hosted within API service in Azure)
     * Function API (Expose functions as a unified API)
 * Easiest way to import an API is via portal, but for regular deployments, larger work etc will need to use Azure Powershell
     * In portal, select API from left pane, then Add API
